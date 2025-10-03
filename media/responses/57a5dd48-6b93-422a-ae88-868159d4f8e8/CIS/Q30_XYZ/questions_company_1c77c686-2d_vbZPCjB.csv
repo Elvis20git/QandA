@@ -1,0 +1,9 @@
+Questions Export,Company 1c77c686-2d61-4bca-bae6-3b68a46cb9ea
+Filters,Status=All,Priority=All,Search=—
+Page,1,Page Size,10,Total,4
+
+ID,Question,Folder,Priority,Assigned To,Due,Status,Submitted By,Date Requested,Date Responded
+43a6bf5a-8280-4694-8627-7cd2c1560cfe,Tricks,CIS,Medium,Elvis Murengerantwari,2025-10-31,Closed,Elvis Murengerantwari,2025-10-02,
+ac15d502-f7de-4e95-a4db-238504cba688,Q30,insurance,Medium,Derrick Sano,2025-10-16,Closed,Elvis Murengerantwari,2025-09-10,
+eae5b732-215e-4c78-b894-dfcb01bcead7,Question_A,indebtedness,High,Derrick Sano,2025-11-25,Closed,Elvis Murengerantwari,2025-09-10,
+0c484baf-b1e0-4b7b-8ed2-79bb1cd03771,dfgv,litigation,Low,Derrick Sano,2025-11-25,Open,Elvis Murengerantwari,2025-09-08,

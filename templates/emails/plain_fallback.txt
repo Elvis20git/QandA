@@ -1,0 +1,2 @@
+{{ company_name }} — {{ file_name_index }}
+Open the app: {{ question_url|default:"" }}

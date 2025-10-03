@@ -1,0 +1,7 @@
+Questions Export,Company 57a5dd48-6b93-422a-ae88-868159d4f8e8
+Filters,Status=All,Priority=All,Search=—
+Page,1,Page Size,10,Total,2
+
+ID,Question,Folder,Priority,Assigned To,Due,Status,Submitted By,Date Requested,Date Responded
+8132c9dc-2a90-4872-952a-55a5167fc0aa,Q_Test2,general,high,1,2025-09-18,open,Elvis Murengerantwari,2025-09-08,
+ea849d3a-7622-4dba-af3d-fea100b1371f,Test_Q1,finance,medium,1,2025-09-10,answered,Elvis Murengerantwari,2025-09-07,2025-09-07
